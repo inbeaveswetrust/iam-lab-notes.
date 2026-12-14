@@ -10,7 +10,8 @@ A glossary of 10 IAM terms (glossary.md) and this repo.
 Build the Entra tenant
 **Hours spent:**
 10+ hours
-Week 2 (Dec 14 - Dec 19)
+
+## Week 2 (Dec 14 - Dec 19)
 **What I learned:**
 
 **What confused me:**
