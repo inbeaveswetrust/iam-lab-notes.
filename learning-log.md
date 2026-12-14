@@ -2,22 +2,26 @@
 
 **What I learned:**
 IAM is the cybersecurity discipline for creating and protecting digital identities and user access permissions. Its goal: the right people get the right resources for the right reasons at the right time.
-**What confused me:**
 
+**What confused me:**
 nothing so far
+
 **What I built:**
-A glossary of 10 IAM terms (glossary.md) and this repo.
+A glossary of 10 IAM terms (!glossary.md) and this repo.
+
 **What I want to learn next:**
 Build the Entra tenant
+
 **Hours spent:**
 10+ hours
 
 ## Week 2 (Dec 14 - Dec 19)
 **What I learned:**
 I learned how to create users, groups and departments in Microsoft Entra ID. I also learned how to add screenshots to a GitHub log, including how to write spaces in file names as %20 so the links work.
-**What confused me:**
 
+**What confused me:**
 At first my screenshots didn't show on GitHub. The cause was spaces in the file names, and the fix was writing them as %20.
+
 **What I built:**
 I built a Microsoft Entra ID lab tenant with 10 test users across four departments: Sales (3), Finance (3), IT (2) and HR (2). Each department has a security group with its matching members, and an All Employees group holds everyone. Membership is assigned manually, which sets up the Mover and Leaver tests in later weeks. I also created an emergency admin account to exclude from Conditional Access policies.
 ![All Employees](week-2/ALL%20Employees.png)
@@ -33,7 +37,7 @@ I built a Microsoft Entra ID lab tenant with 10 test users across four departmen
 ![Sales Group](week-2/Sales%20Group.png)
 
 **What I want to learn next:**
-
 MFA and Conditional Access
+
 **Hours spent:**
 10+ hours
