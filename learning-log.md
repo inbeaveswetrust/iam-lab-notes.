@@ -24,6 +24,7 @@ At first my screenshots didn't show on GitHub. The cause was spaces in the file 
 
 **What I built:**
 I built a Microsoft Entra ID lab tenant with 10 test users across four departments: Sales (3), Finance (3), IT (2) and HR (2). Each department has a security group with its matching members, and an All Employees group holds everyone. Membership is assigned manually, which sets up the Mover and Leaver tests in later weeks. I also created an emergency admin account to exclude from Conditional Access policies.
+
 ![All Employees](week-2/ALL%20Employees.png)
 
 ![Finance Group](week-2/Finance%20Group.png)
