@@ -25,17 +25,17 @@ At first my screenshots didn't show on GitHub. The cause was spaces in the file 
 **What I built:**
 I built a Microsoft Entra ID lab tenant with 10 test users across four departments: Sales (3), Finance (3), IT (2) and HR (2). Each department has a security group with its matching members, and an All Employees group holds everyone. Membership is assigned manually, which sets up the Mover and Leaver tests in later weeks. I also created an emergency admin account to exclude from Conditional Access policies.
 
-![All Employees](week-2/ALL%20Employees.png)
+![All Employees](week-2/ALL%20Employees%20(2).png)
 
-![Finance Group](week-2/Finance%20Group.png)
+![Finance Group](week-2/Finance%20Group%20(1).png)
 
-![Groups and members](week-2/Groups.png)
+![Groups and members](week-2/Groups%20(1).png)
 
-![HR Group](week-2/HR%20Group.png)
+![HR Group](week-2/HR%20Group%20(1).png)
 
-![IT Group](week-2/IT%20Group.png)
+![IT Group](week-2/IT%20Group%20(1).png)
 
-![Sales Group](week-2/Sales%20Group.png)
+![Sales Group](week-2/Sales%20Group%20(1).png)
 
 **What I want to learn next:**
 MFA and Conditional Access
