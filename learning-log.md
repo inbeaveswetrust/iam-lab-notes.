@@ -42,3 +42,20 @@ MFA and Conditional Access
 
 **Hours spent:**
 10+ hours
+
+## Week 3 log entry: Conditional Access
+
+**What I learned:** I built three Conditional Access policies in report-only mode: require MFA for all users except the emergency account, require MFA for admins, and block sign-ins from outside my country using a named location. I signed in as two test users, then opened the sign-in logs and used the Report only tab to see which policy applied. Report-only mode shows what a policy would do without locking anyone out, so I would test a block policy this way before turning it on in a real company.
+
+**What I built:**
+- **CA01 - Require MFA all users:** Result was *Report-only: User action required*. The test user (Blue Sales) would have been prompted for MFA, so a stolen password alone would not be enough to get in.
+- **CA02 - Require MFA admins:** Did not apply, because that test user is not an admin.
+- **CA03 - Block outside allowed country:** Did not apply, because the sign-in came from the allowed country.
+
+![Report-only results for CA01](week-3/CA01-report-only.png)
+
+**What confused me:** Signing in and out of different accounts, and waiting for the system to update before I could build all three policies.
+
+**What I want to learn next:** The SC-300 study guide, starting with the authentication and access management domain.
+
+**Hours spent:** 6+
