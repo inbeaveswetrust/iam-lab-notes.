@@ -52,7 +52,7 @@ MFA and Conditional Access
 - **CA02 - Require MFA admins:** Did not apply, because that test user is not an admin.
 - **CA03 - Block outside allowed country:** Did not apply, because the sign-in came from the allowed country.
 
-![Report-only results for CA01](week-3/CA01-report-only.png)
+![Report-only results for CA01](CA01-report-only.png)
 
 **What confused me:** Signing in and out of different accounts, and waiting for the system to update before I could build all three policies.
 
