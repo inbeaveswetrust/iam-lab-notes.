@@ -54,8 +54,10 @@ MFA and Conditional Access
 
 ![Report-only results for CA01](CA01-report-only.png)
 
-**What confused me:** Signing in and out of different accounts, and waiting for the system to update before I could build all three policies.
+**What confused me:** 
+Signing in and out of different accounts, and waiting for the system to update before I could build all three policies.
 
-**What I want to learn next:** The SC-300 study guide, starting with the authentication and access management domain.
+**What I want to learn next:** 
+The SC-300 study guide, starting with the authentication and access management domain.
 
 **Hours spent:** 6+
